@@ -1,5 +1,72 @@
-<h1>Desafio de projeto do Felipão: Mario Kart.JS</h1>
+# 🏎️ Mario Kart Race Simulator (Node.js)
 
+---
+
+## 🎮 Sobre o projeto
+
+Este projeto consiste em um **simulador de corrida em terminal**, onde dois personagens são sorteados aleatoriamente e competem ao longo de 5 rodadas. Cada rodada possui um tipo de desafio diferente, exigindo habilidades específicas dos jogadores.
+
+---
+
+## ⚙️ Mecânicas do jogo
+
+- Dois personagens são sorteados aleatoriamente (sem repetição)
+- A corrida acontece em **5 rodadas**
+- Cada rodada possui um tipo de bloco:
+  - **RETA** → usa atributo de velocidade
+  - **CURVA** → usa atributo de manobrabilidade
+  - **CONFRONTO** → usa atributo de poder
+
+---
+
+## 🎲 Sistema de jogo
+
+- A cada rodada:
+  - Um tipo de bloco é sorteado
+  - Cada jogador rola um dado (1 a 6)
+  - O resultado do dado é somado ao atributo correspondente
+
+- No bloco de confronto:
+  - O jogador com maior poder faz o oponente perder 1 ponto (se tiver pontos)
+
+- O vencedor da rodada ganha 1 ponto
+
+---
+
+## 🏆 Condição de vitória
+
+Ao final das 5 rodadas:
+- O jogador com mais pontos vence
+- Em caso de empate, o jogo termina empatado
+
+---
+
+## 🧠 Conceitos aplicados
+
+- Lógica de programação
+- Estruturas condicionais (`if`, `switch`)
+- Funções assíncronas (`async/await`)
+- Manipulação de arrays e objetos
+- Geração de números aleatórios
+- Simulação de regras de jogo
+
+---
+
+## 🚀 Tecnologias utilizadas
+
+- Node.js (sem frameworks)
+- Typescript
+
+---
+
+## 📌 Objetivo
+
+Praticar fundamentos de desenvolvimento backend com Node.js, criando uma aplicação simples, mas com regras bem definidas e fluxo de execução estruturado.
+
+---
+
+💡 Projeto ideal para treinar lógica, estruturação de código e simulação de sistemas baseados em regras.
+  
   <table>
         <tr>
             <td>
@@ -73,31 +140,3 @@
             </td>
         </tr>
     </table>
-
-<p></p>
-
-<h3>🕹️ Regras & mecânicas:</h3>
-
-<b>Jogadores:</b>
-
-<input type="checkbox" id="jogadores-item" />
-<label for="jogadores-item">O Computador deve receber dois personagens para disputar a corrida em um objeto cada</label>
-
-<b>Pistas:</b>
-
-<ul>
-  <li><input type="checkbox" id="pistas-1-item" /> <label for="pistas-1-item">Os personagens irão correr em uma pista aleatória de 5 rodadas</label></li>
-  <li><input type="checkbox" id="pistas-2-item" /> <label for="pistas-2-item">A cada rodada, será sorteado um bloco da pista que pode ser uma reta, curva ou confronto</label>
-    <ul>
-      <li><input type="checkbox" id="pistas-2-1-item" /> <label for="pistas-2-1-item">Caso o bloco da pista seja uma RETA, o jogador deve jogar um dado de 6 lados e somar o atributo VELOCIDADE, quem vencer ganha um ponto</label></li>
-      <li><input type="checkbox" id="pistas-2-2-item" /> <label for="pistas-2-2-item">Caso o bloco da pista seja uma CURVA, o jogador deve jogar um dado de 6 lados e somar o atributo MANOBRABILIDADE, quem vencer ganha um ponto</label></li>
-      <li><input type="checkbox" id="pistas-2-3-item" /> <label for="pistas-2-3-item">Caso o bloco da pista seja um CONFRONTO, o jogador deve jogar um dado de 6 lados e somar o atributo PODER, quem perder, perde um ponto</label></li>
-      <li><input type="checkbox" id="pistas-2-3-item" /> <label for="pistas-2-3-item">Nenhum jogador pode ter pontuação negativa (valores abaixo de 0)</label></li>
-    </ul>
-  </li>
-</ul>
-
-<b>Condição de vitória:</b>
-
-<input type="checkbox" id="vitoria-item" />
-<label for="vitoria-item">Ao final, vence quem acumulou mais pontos</label>
