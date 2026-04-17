@@ -55,7 +55,7 @@ Ao final das 5 rodadas:
 ## 🚀 Tecnologias utilizadas
 
 - Node.js (sem frameworks)
-- Typescript
+- Javascript
 
 ---
 
